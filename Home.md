@@ -12,12 +12,12 @@ Roadmap:
  | **WebApp:**      |Consuming and displaying one page read from REST API |Consuming and displaying one page read from REST API using partial criteria (Author, Title) |Consuming and displaying books using full critetia 
  | **REST API:**    |Getting book using partial criteria; < 50% of test coverage |Getting books by partial criteria; 60% of test coverage using h2 database and REST Assured |Getting books using full criteria; 70% of test coverage using h2 database and REST Assured 
 
-**DEMO 22.08.2017**
+**DEMO 08.09.2017**
 
 | Area | Pessimistic | Realistic | Optimistic |
 |:-------------:|:-------------:|:------:|:---:|
-|**Environment:** |Realistic from previous demo |Optimistic from previous demo | |
-|**Database:**    |Realistic from previous demo |Optimistic from previous demo | |
-|**Crawler:**     |Realistic from previous demo |Optimistic from previous demo | |
-|**WebApp:**      |Realistic from previous demo |Optimistic from previous demo | |
-|**REST API:**    |Realistic from previous demo |Optimistic from previous demo | |
+|**Environment:** |Realistic from previous demo |Optimistic from previous demo |Add statistict from code quality tools to Jenkins |
+|**Database:**    |Realistic from previous demo |Optimistic from previous demo |Relational database using MySQL, integration tests of database |
+|**Crawler:**     |Realistic from previous demo |Optimistic from previous demo |>75% of test coverage; 5 crawlers, one scratching bookstore page, rest will read data from REST API |
+|**WebApp:**      |Realistic from previous demo |Optimistic from previous demo |>75% of test coverage; functional UI which allow to search books stored in database using multiple filters |
+|**REST API:**    |Realistic from previous demo |Optimistic from previous demo |>75% of test coverage; REST allowing to communicate with our UI, and saving data from crawlers in database |
