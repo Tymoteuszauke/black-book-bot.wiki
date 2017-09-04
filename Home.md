@@ -18,10 +18,10 @@ Roadmap:
  |:-------------:|:-------------:|:------:|:---:|
  | **Environment:** |Set-up tools for code quality (Sonar, Jacoco, Checkstyle, Finsbugs) and for CI (Jenkins, Waffle) |Same as pessimistic |Same as pessimistic |
  | **Database:**    |Relational schema (Books, Bookstores, BookDiscounts) |same as pessimistic |same as pessimistic |
- | **Crawler:**     |One Crawler (html scrapper) which gathers data from "matras.pl"|Two crawlers: (also scrapper) which gathers data from "matras.pl" and "czytam.pl" site | Three Crawlers ("matras.pl", "czytam.pl", google books REST API) |
+ | **Crawlers:**     |One Crawler (html scrapper) which gathers data from "matras.pl"|Two crawlers: (also scrapper) which gathers data from "matras.pl" and "czytam.pl" site | Three Crawlers ("matras.pl", "czytam.pl", google books REST API) |
  | **WebApp:**      |Displays BookDiscounts|Displays BookDiscounts with textual feature search with some criteria |Displays BookDiscounts with textual search feature with full criteria|
  | **REST API:**    |GET method which returns view of all books stored in database|GET method which returns view of books with textual search (by title or author name)|GET method which returns view of books with textual search (by title or author name) and also within set price range|
-|**Persistence API:**|Allows all scrappers to save their results in shared DB|Allows all scrappers to save their results in shared DB|Same as realistic|
+|**Persistence API:**|Allows all scrappers to save their results in shared DB|Same as pessimistic|Same as pessimistic|
 
 **DEMO 08.09.2017**
 
